@@ -1,0 +1,17 @@
+2026-04-09 09:58:01 INFO: System boot initiated
+2026-04-09 09:58:05 INFO: Loading kernel modules
+2026-04-09 09:58:10 INFO: Network interface initialized
+2026-04-09 09:58:15 WARNING: Low memory detected
+2026-04-09 09:58:20 INFO: Attempting memory cleanup
+2026-04-09 09:58:25 ERROR: Failed to load driver
+2026-04-09 09:58:30 INFO: Retrying driver load
+2026-04-09 09:58:35 ERROR: Failed to load driver
+2026-04-09 09:58:40 WARNING: High CPU usage
+2026-04-09 09:58:45 INFO: Disk check started
+2026-04-09 09:58:50 ERROR: Disk not found
+2026-04-09 09:58:55 INFO: Network reconnecting
+2026-04-09 09:59:00 ERROR: Network timeout
+2026-04-09 09:59:05 WARNING: Packet loss detected
+2026-04-09 09:59:10 INFO: System stabilized
+2026-04-09 09:59:15 ERROR: Sensor failure detected
+2026-04-09 09:59:20 INFO: Logging service running
